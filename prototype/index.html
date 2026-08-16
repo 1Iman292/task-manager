@@ -1,0 +1,82 @@
+<!DOCTYPE html>              <!-- современный режим отрисовки, без quirks mode -->
+<html lang="ru">             <!-- язык страницы: голос скринридера, переносы -->
+<head>
+  <meta charset="UTF-8">     <!-- кодировка ПЕРВОЙ строкой в head -->
+  <!-- ширина = ширине экрана телефона; понадобится в главе 10 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои задачи — Task Manager</title>  <!-- подпись вкладки и результата поиска -->
+</head>
+<body>
+  <header>                          <!-- шапка страницы: одна на документ -->
+    <h1>Task Manager</h1>           <!-- ЕДИНСТВЕННЫЙ h1: название страницы -->
+    <nav>                           <!-- блок навигации -->
+      <ul>                          <!-- пункты меню — это список -->
+        <li><a href="index.html">Мои задачи</a></li>
+        <li><a href="login.html">Выйти</a></li>  <!-- пока просто ссылка на вход -->
+      </ul>
+    </nav>
+  </header>
+    <main>                                  <!-- ровно один main на страницу -->
+    <section>                             <!-- тематический раздел с заголовком -->
+      <h2>Добавить задачу</h2>            <!-- уровень 2: вложен в h1 -->
+      <!-- action="#" — отправлять пока некуда; обработчик появится позже -->
+      <form action="#" method="post">
+        <!-- for="title" ↔ id="title": скринридер произнесёт подпись -->
+        <label for="title">Название</label>
+        <!-- name="title" — ключ для сервера; required — браузер не даст отправить пустым -->
+        <input type="text" id="title" name="title" required
+               placeholder="Например: купить хлеб">
+
+        <label for="description">Описание</label>
+        <!-- textarea: многострочный текст, закрывающий тег обязателен -->
+        <textarea id="description" name="description" rows="3"></textarea>
+
+        <label for="status">Статус</label>
+        <!-- select: значения value — технические ключи, текст — для человека -->
+        <select id="status" name="status">
+          <option value="todo" selected>К выполнению</option>
+          <option value="in_progress">В работе</option>
+          <option value="done">Готово</option>
+        </select>
+
+        <label for="dueDate">Срок</label>
+        <!-- type="date" даёт календарь браузера, значение в формате ГГГГ-ММ-ДД -->
+        <input type="date" id="dueDate" name="dueDate">
+
+        <label for="tags">Теги</label>
+        <input type="text" id="tags" name="tags" placeholder="дом, срочно">
+
+        <!-- type="submit" — именно эта кнопка отправляет форму -->
+        <button type="submit">Добавить задачу</button>
+      </form>
+    </section>
+        <section>
+      <h2>Список задач</h2>
+      <!-- ul: скринридер объявит «список, N элементов» -->
+      <ul>
+        <li>
+          <!-- article: задача осмысленна и вне этой страницы -->
+          <article>
+            <h3>Купить хлеб</h3>            <!-- уровень 3: вложен в h2 раздела -->
+            <p>Зайти в пекарню у метро.</p>
+            <!-- time с datetime: машиночитаемая дата рядом с человекочитаемой -->
+            <p>Срок: <time datetime="2026-07-24">24 июля 2026</time></p>
+            <p>Статус: в работе</p>
+          </article>
+        </li>
+        <li>
+          <article>
+            <h3>Сдать инкремент Д6</h3>
+            <p>Закоммитить два HTML-файла в task-manager.</p>
+            <p>Статус: к выполнению</p>
+          </article>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>                                  <!-- подвал: служебная информация -->
+    <p>Учебный проект курса «AI-разработчик». Прототип без стилей.</p>
+  </footer>
+</body>
+</html>
