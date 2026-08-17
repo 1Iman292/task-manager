@@ -4,36 +4,42 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Вход — Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-        <h1>Task Manager</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Мои задачи</a></li>
-                <li><a href="login.html">Войти</a></li>
-            </ul>
-        </nav>
-    </header>
+    <body class="bg-slate-50 text-slate-900">
+    <div class="max-w-sm mx-auto p-4 min-h-screen flex flex-col justify-center">
+        <header class="text-center mb-8">
+            <h1 class="text-2xl font-bold text-brand">Task Manager</h1>
+            <p class="text-sm text-slate-600 mt-1">Войдите в свой аккаунт</p>
+        </header>
 
-    <main>
-        <h1>Вход</h1>
-        <form action="#" method="post">
-            <div>
-                <label for="email">Электронная почта</label>
-                <input type="email" id="email" name="email" required>
-            </div>
-            <div>
-                <label for="password">Пароль</label>
-                <input type="password" id="password" name="password" required>
-            </div>
-            <button type="submit">Войти</button>
-        </form>
-        <p><a href="index.html">← Ко списку задач</a></p>
-    </main>
+        <main>
+            <form action="#" method="post" class="space-y-4">
+                <div>
+                    <label for="login-email" class="block text-sm font-medium text-slate-700">Email</label>
+                    <input type="email" id="login-email" name="email" required
+                           class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent">
+                </div>
+                <div>
+                    <label for="login-password" class="block text-sm font-medium text-slate-700">Пароль</label>
+                    <input type="password" id="login-password" name="password" required
+                           class="w-full rounded-md border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-brand focus:border-transparent">
+                </div>
+                <button type="submit" class="w-full rounded-md bg-brand px-4 py-2 text-sm font-medium text-white hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-brand">
+                    Войти
+                </button>
+            </form>
+            <p class="mt-4 text-center text-sm text-slate-600">
+                Нет аккаунта? <a href="#" class="text-brand hover:underline">Зарегистрироваться</a>
+            </p>
+        </main>
 
-    <footer>
-        <p>Учебный проект курса «AI-разработчик». Прототип без стилей.</p>
-    </footer>
+        <footer class="mt-8 border-t border-slate-200 pt-4 text-center text-xs text-slate-500">
+            <p>Учебный проект курса «AI-разработчик». Прототип без стилей.</p>
+        </footer>
+    </div>
+</body>
+
 </body>
 </html>
