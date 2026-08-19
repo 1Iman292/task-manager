@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Купить кофе",
+    "description": "Зайти в пекарню у метро",
+    "status": "done",
+    "dueDate": "2026-08-15",
+    "tags": ["покупки"]
+  },
+  {
+    "id": 2,
+    "title": "Написать app.jsx",
+    "description": "Повторить материал",
+    "status": "in_progress",
+    "dueDate": "2026-08-17",
+    "tags": ["учеба"]
+  },
+   {
+    "id": 3,
+    "title": "Заказать книгу",
+    "description": "Прочитать аннотацию",
+    "status": "in_progress",
+    "dueDate": "2026-08-18",
+    "tags": ["покупки"]
+  }
+]
